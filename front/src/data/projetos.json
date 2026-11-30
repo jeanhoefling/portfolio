@@ -32,8 +32,18 @@
   {
     "id": 4,
     "nome": "Projeto de Pesquisa",
-    "descricao": "Projeto de pesquisa em fase inicial em que estou responsável por construir um backend em Java.",
+    "descricao": "Projeto de pesquisa em que fui responsável por construir um backend em Java e Spring Boot. A aplicação mobile final possui uma interface de conversação com uma inteligência artificial para auxílio no preenchimento de formulários.",
     "tecnologias": ["Java", "Spring", "Flyway", "JPA"],
+    "imagem": "",
+    "link": "",
+    "repositorio": "",
+    "status": "Concluído"
+  },
+  {
+    "id": 5,
+    "nome": "Idioma sem Fronteiras",
+    "descricao": "Atuei como gerente deste projeto, realizado enquanto membro da CompAct Jr. O objetivo era a refatoração visual do website já existente.",
+    "tecnologias": ["Gerência", "Wordpress"],
     "imagem": "",
     "link": "",
     "repositorio": "",
